@@ -9,7 +9,7 @@
 class Kanea < Formula
   desc "Container orchestration in one binary"
   homepage "https://github.com/m18h/kanea"
-  version "0.43.0"
+  version "0.44.1"
   license "Apache-2.0"
 
   livecheck do
@@ -19,22 +19,22 @@ class Kanea < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/m18h/kanea/releases/download/v0.43.0/kanea_0.43.0_darwin_arm64.tar.gz"
-      sha256 "b235849281b161e2b3d5670cc7f1fbc56d593f0e526fb45f82b02482e3836cca"
+      url "https://github.com/m18h/kanea/releases/download/v0.44.1/kanea_0.44.1_darwin_arm64.tar.gz"
+      sha256 "8d512a9f56d88bf2c6c9d4662c1def46fddb36f5028f1133944018cde02cc27c"
     end
     on_intel do
-      url "https://github.com/m18h/kanea/releases/download/v0.43.0/kanea_0.43.0_darwin_amd64.tar.gz"
-      sha256 "24241e334ddfa6bb4b31a6894be2495adc00ebc9e45d5af6140d856663619e19"
+      url "https://github.com/m18h/kanea/releases/download/v0.44.1/kanea_0.44.1_darwin_amd64.tar.gz"
+      sha256 "54c487953e75175ca9cd9c61cd76c8c6cd7a4724e670c2d5f5026af344d1ccdd"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/m18h/kanea/releases/download/v0.43.0/kanea_0.43.0_linux_arm64.tar.gz"
-      sha256 "c0fa4f9c2bf1a700e3fa3393d08e31b05e27ce7db49475048eeeff26978deae0"
+      url "https://github.com/m18h/kanea/releases/download/v0.44.1/kanea_0.44.1_linux_arm64.tar.gz"
+      sha256 "05ddd88eda492cddf7cdb1527d9c42c600fa8f314c5eb3ca0ec8467efc5cff89"
     end
     on_intel do
-      url "https://github.com/m18h/kanea/releases/download/v0.43.0/kanea_0.43.0_linux_amd64.tar.gz"
-      sha256 "7e3f5f021bb54ceb66ef419191e9b3dc155a6156d65b442f289e49391ead96e2"
+      url "https://github.com/m18h/kanea/releases/download/v0.44.1/kanea_0.44.1_linux_amd64.tar.gz"
+      sha256 "05614025522024a7aba2b3de3444e2a710d6e7530c02e24c3febc2089a7c7a3f"
     end
   end
 
